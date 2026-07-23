@@ -30,14 +30,25 @@
     });
   });
 
-  /* Hero object drifts a few millimetres with scroll — nothing spins for the sake of spinning */
+  /* Hero object: slow breathing float, millimetre pointer parallax, gentle scroll drift.
+     The object never spins for the sake of spinning. */
   var stage = document.querySelector(".hero-stage");
   if (stage) {
+    var pic = stage.querySelector("picture");
+    gsap.to(pic, { y: -8, duration: 3.6, ease: "sine.inOut", yoyo: true, repeat: -1 });
     gsap.to(stage, {
       y: 26,
       ease: "none",
       scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: 0.8 }
     });
+    if (window.matchMedia("(pointer: fine)").matches) {
+      var qx = gsap.quickTo(pic, "x", { duration: 0.9, ease: "power2.out" });
+      var qr = gsap.quickTo(pic, "rotation", { duration: 1.2, ease: "power2.out" });
+      window.addEventListener("pointermove", function (e) {
+        var nx = (e.clientX / window.innerWidth) * 2 - 1;
+        qx(nx * 7); qr(nx * 0.6);
+      }, { passive: true });
+    }
   }
 
 })();

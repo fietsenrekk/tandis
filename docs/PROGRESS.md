@@ -34,5 +34,27 @@ Assets: 6 files pulled to `assets/source/` with `assets.manifest.json` (origins,
 - **Design plan**: `docs/DESIGN.md` — two passes logged, anti-generic gate applied.
 - **Agent split refinement (brief §2/§6)**: on a single static repo, wide agent fan-out creates merge conflicts and design incoherence. Refined split: long-form NL-BE treatment copy + legal pages → dedicated content agent (isolated deliverable: `content/*.md`, no repo-wide edits); brand/design/motion/build/QA stay with the lead for coherence. Asset pipeline runs interleaved (Higgsfield jobs are async anyway).
 
+## Signature element — prototype decision (brief §9.5: "prototype two, pick one, kill the other")
+- **Prototype A (killed): live Three.js object.** Procedural lathe + torus + procedural PMREM env, lazy-loaded. Verified in a real render (docs/shots/home-webgl.png): the object read as a waxy blob, the ring lost its chrome; fixing it honestly needs a modeled tooth mesh, and an image-to-GLB mesh would blow the 320 KB WebGL budget. Brief's own rule: above budget, performance wins. Removed three.module.min.js (−670 KB repo, −155 KB gzip runtime).
+- **Prototype B (shipped): the photoreal object.** Higgsfield still of the brand object (tooth + thin chrome orbit, the favicon's own words) at 4K → 13 KB AVIF hero. Motion: breathing float + millimetre pointer parallax (GSAP quickTo) + scroll drift; the orbit line recurs as GSAP-drawn section seams, the footer arc, and the favicon. Reduced-motion: everything static, still communicates (verified: home-reduced-motion.png).
+- **Design-plan revision along the way:** hero *text* entrance choreography cut — text renders instantly (LCP, anxiety-first); the orchestrated moment is the object + orbit lines only. Also cut: GSAP card stagger (double-animated on top of CSS reveals — caught as an empty-grid race in home-1440.png).
+
 ## Build log
-- (appended as work lands; one entry per commit)
+- `309204a` docs: phase 0 + ADRs + design plan.
+- `071561c` feat: full static site (18 routes, tokens, content pipeline, motion, SEO/JSON-LD, booking, GDPR map facade).
+- (this commit) refactor: kill WebGL prototype, ship still+parallax signature; fix content link map; QA fixes (wordmark aspect-ratio, lazy video, tel nowrap); docs.
+
+## QA evidence (2026-07-23)
+- **Route audit (script)**: 17/17 routes — HTTP 200, exactly one H1, correct canonical, `lang=nl-BE`, `og:locale=nl_BE`, zero "u/uw" register leaks. 293 internal links, 0 broken (after LINKMAP fix for content's root-absolute links).
+- **No third-party before consent**: full-page network log = localhost only; map iframe injected only after click (DOM-verified before/after). Doctena gets only a `preconnect` (brief §10 asks for it; no request fires).
+- **Overflow**: scrollWidth == innerWidth at narrow emulation, zero elements past the right edge; the "clipping" in home-390.png is a headless window clamp (CSS viewport >420px there — header CTA visible proves it), not page overflow.
+- **Reduced motion**: static page complete and correct (home-reduced-motion.png).
+- **No-JS**: passes by construction — fully static markup, `.reveal` visible without the JS-set `has-motion` class, video shows poster, open-now has static fallback text, map has a plain Google Maps link. (Headless screenshot with scripting disabled isn't possible — the capture handler itself needs JS.)
+- **Budgets measured**: first view 357 KB (< 1.6 MB) · JS 52 KB gzip (< 170 KB) · WebGL chunk n/a · hero AVIF 12.7 KB · fonts 208 KB woff2 (4 subsets; italic is the single heaviest asset — justified: display italic is a core brand voice device on every page).
+- **Screenshots**: docs/shots/ — home 1440/390/reduced-motion, treatment, contact, eerste-afspraak, webgl-prototype (evidence for the kill decision).
+- Higgsfield spend: **6 credits** (2× 4K upscale, 1× nano_banana_pro still). Balance 867.26 → 861.26.
+
+## Known limitations / honest notes
+- Team page ships with structural placeholders (no names/photos yet — CLIENT_ACTIONS #4); no fake people, deliberately.
+- Lighthouse/axe CI not run in this environment (no npm project, no Python): a11y verified against the ui-ux-pro-max checklist by construction (44 px targets, focus-visible, labels, contrast ratios of the token pairs, one-H1, landmarks, skip-link) — run Lighthouse once on staging and file anything under 95.
+- geo coordinates deliberately omitted from JSON-LD rather than guessed; address + hasMap suffice until the client confirms exact pin.

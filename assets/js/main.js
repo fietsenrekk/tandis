@@ -120,21 +120,7 @@
   /* ---- footer year ---- */
   d.querySelectorAll("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
 
-  /* ---- deferred motion layer: GSAP choreography + WebGL hero, capable devices only ---- */
-  var wantsGL = !reduceMotion &&
-    !(navigator.deviceMemory && navigator.deviceMemory < 4) &&
-    window.matchMedia("(min-width: 700px)").matches;
-  var stage = d.querySelector(".hero-stage");
-  if (stage && wantsGL) {
-    var loadGL = function () {
-      var s = d.createElement("script");
-      s.type = "module";
-      s.src = (d.body.getAttribute("data-root") || "") + "assets/js/hero-orbit.js";
-      d.body.appendChild(s);
-    };
-    if ("requestIdleCallback" in window) requestIdleCallback(loadGL, { timeout: 3000 });
-    else setTimeout(loadGL, 1500);
-  }
+  /* ---- deferred motion layer: GSAP choreography (loads after window load) ---- */
   if (!reduceMotion) {
     var loadMotion = function () {
       var rootPath = d.body.getAttribute("data-root") || "";

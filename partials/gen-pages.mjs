@@ -15,10 +15,24 @@ function fm(md) {
   return { meta, body: md.slice(m[0].length) };
 }
 
+const LINKMAP = {
+  "/tarieven": "{{ROOT}}tarieven-en-terugbetaling/",
+  "/tarieven-en-terugbetaling": "{{ROOT}}tarieven-en-terugbetaling/",
+  "/eerste-afspraak": "{{ROOT}}eerste-afspraak/",
+  "/juridisch/privacy": "{{ROOT}}juridisch/privacy/",
+  "/juridisch/cookies": "{{ROOT}}juridisch/cookies/",
+  "/behandelingen": "{{ROOT}}behandelingen/",
+  "/contact": "{{ROOT}}contact/",
+  "/faq": "{{ROOT}}faq/"
+};
+
 function inline(t) {
   return t
     .replace(/&(?![a-z]+;)/g, "&amp;")
-    .replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, a, b) => `<a href="${b}"${b.startsWith("http") ? ' target="_blank" rel="noopener noreferrer"' : ""}>${a}</a>`)
+    .replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, a, b) => {
+      const href = LINKMAP[b.replace(/\/$/, "")] || b;
+      return `<a href="${href}"${href.startsWith("http") ? ' target="_blank" rel="noopener noreferrer"' : ""}>${a}</a>`;
+    })
     .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
     .replace(/\b03 888 68 88\b/g, '<a href="{{TEL_HREF}}">{{TEL_TEXT}}</a>')
     .replace(/\b0903 39 969\b/g, '<a href="tel:090339969">0903 39 969</a>')
@@ -211,7 +225,7 @@ ${asideCard.replace("treatment-aside", "tarieven-aside")}
     const lines = s.split("\n");
     const title = lines[0].replace(/^\d+\.\s*/, "");
     const rest = mdToHtml(lines.slice(1).join("\n"));
-    return `<li class="reveal"><h3>${title}</h3>${rest}</li>`;
+    return `<li class="reveal"><h2>${title}</h2>${rest}</li>`;
   }).join("\n");
   const page = head(meta, "eerste-afspraak/", { depth: 1 }) + `
 <div class="container">

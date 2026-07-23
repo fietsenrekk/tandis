@@ -170,10 +170,8 @@ body.menu-open{overflow:hidden}
 .hero-ctas{display:flex;flex-wrap:wrap;gap:var(--space-2);align-items:center}
 .hero-note{margin-top:var(--space-3);color:var(--brand-soft)}
 .hero-stage{position:relative;aspect-ratio:1;min-height:280px}
-.hero-stage img,.hero-stage canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:var(--radius)}
-.hero-stage canvas{opacity:0;transition:opacity .8s var(--ease)}
-.hero-stage.gl-ready canvas{opacity:1}
-.hero-stage.gl-ready img{opacity:0;transition:opacity .8s var(--ease)}
+.hero-stage picture{position:absolute;inset:0;will-change:transform}
+.hero-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:var(--radius)}
 @media(max-width:860px){
   .hero-grid{grid-template-columns:1fr}
   .hero-stage{order:-1;max-width:20rem;margin-inline:auto;width:70%}
@@ -199,7 +197,7 @@ body.menu-open{overflow:hidden}
 .section-porcelain .treatment-card{background:var(--porcelain)}
 .treatment-card:hover{background:var(--enamel)}
 .section-porcelain .treatment-card:hover{background:var(--enamel)}
-.treatment-card h3{margin:0}
+.treatment-card :is(h2,h3){margin:0;font-size:var(--fs-h3);line-height:1.25}
 .treatment-card p{font-size:var(--fs-small);color:var(--brand-soft);margin:0;flex:1}
 .treatment-card .card-link{font-weight:500;font-size:var(--fs-small);text-decoration:none;color:var(--brand);display:inline-flex;gap:.4rem;align-items:center}
 .treatment-card .card-link::after{content:"→";transition:translate .2s var(--ease)}
@@ -241,6 +239,7 @@ body.menu-open{overflow:hidden}
 .prose strong{font-weight:600}
 .prose-cta{margin-top:var(--space-5);padding:var(--space-4);background:var(--porcelain);border-radius:var(--radius);display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-3);justify-content:space-between}
 .prose-cta p{margin:0;font-family:var(--font-display);font-size:var(--fs-h3);max-width:26ch;text-wrap:balance}
+.prose-cta a[href^="tel:"],.footer-urgent a,a.tel-link{white-space:nowrap}
 
 /* two-col layout for treatment pages: content + aside */
 .article-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:var(--space-6);align-items:start}
@@ -263,7 +262,7 @@ body.menu-open{overflow:hidden}
 .steps li::after{content:"";position:absolute;left:1.25rem;top:3rem;bottom:.4rem;width:1px;background:var(--line)}
 .steps li:last-child{padding-bottom:0}
 .steps li:last-child::after{display:none}
-.steps h3{margin-bottom:.3em}
+.steps h2{margin-bottom:.3em;font-size:var(--fs-h3);line-height:1.25}
 .steps p{margin:0;color:var(--ink)}
 
 /* ---------- FAQ ---------- */
@@ -305,7 +304,7 @@ body.menu-open{overflow:hidden}
 .team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-4)}
 .team-card{background:var(--porcelain);border-radius:var(--radius);padding:var(--space-4);text-align:left}
 .team-mark{width:4.5rem;height:4.5rem;border-radius:999px;border:1px solid var(--chrome);display:grid;place-items:center;font-family:var(--font-display);font-size:1.6rem;color:var(--brand);margin-bottom:var(--space-3)}
-.team-card h3{margin-bottom:.2em}
+.team-card h2{margin-bottom:.2em;font-size:var(--fs-h3);line-height:1.25}
 .team-card .role{font-family:var(--font-mono);font-size:var(--fs-mono);color:var(--brand-soft)}
 @media(max-width:860px){.team-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.team-grid{grid-template-columns:1fr}}

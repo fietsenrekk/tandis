@@ -56,5 +56,64 @@
       "used_for": "'Moderne zorg' section band.",
       "processing": "ffmpeg re-encode (H.264 crf tuned + faststart) at 1600w and 960w, poster frame extracted as AVIF/WebP. Decision: skip Higgsfield upscale_video/reframe - 1080p exceeds the largest rendered size of the band (object-fit cover), so credits are better spent on stills. Documented in PROGRESS."
     }
-  ]
+  ],
+  "processed": [
+    {
+      "file": "assets/img/hero-orbit-1200.{avif,webp,jpg} + hero-orbit-800.webp",
+      "chain": "nano_banana_pro 16:9 still (job 18f0fdd7) -> bytedance upscale 4k (job 565c4c33) -> ffmpeg square crop 2294px @x1666 -> AVIF/WebP/JPG",
+      "use": "hero signature object + reduced-motion state",
+      "generated": true,
+      "kb": {
+        "avif": 12.7,
+        "webp": 20.8,
+        "jpg": 44.9
+      }
+    },
+    {
+      "file": "assets/img/og-tandis.jpg",
+      "chain": "same 4k still -> 1200x630 crop",
+      "use": "og:image sitewide",
+      "generated": true,
+      "kb": 25.6
+    },
+    {
+      "file": "assets/img/apple-touch-icon.png",
+      "chain": "same 4k still -> square crop -> 180px",
+      "use": "apple-touch-icon",
+      "generated": true,
+      "kb": 28.8
+    },
+    {
+      "file": "assets/img/praktijk-{800,1200}.webp",
+      "chain": "source practice-render.png (Gemini, from live site) -> 4:5 crop -> WebP",
+      "use": "welkom/praktijk mood image",
+      "generated": true,
+      "kb": {
+        "w800": 44.1,
+        "w1200": 85.2
+      }
+    },
+    {
+      "file": "assets/media/clinic-scan-{1600,960}.mp4 + assets/img/scan-poster-1600.jpg",
+      "chain": "stock mp4 -> ffmpeg H264 crf24/26 faststart, poster @2s",
+      "use": "moderne zorg band (lazy, IO-gated)",
+      "generated": false,
+      "kb": {
+        "v1600": 1009,
+        "v960": 360,
+        "poster": 71.8
+      }
+    },
+    {
+      "file": "assets/img/favicon.svg",
+      "chain": "verbatim tooth-glyph path from logo SVG, fill #154150",
+      "use": "favicon",
+      "generated": false,
+      "kb": 1.2
+    }
+  ],
+  "higgsfield_credit_spend": {
+    "total": 6,
+    "detail": "2 (smile 4k upscale, unused in final layout but archived) + 2 (nano still) + 2 (still 4k upscale)"
+  }
 }
