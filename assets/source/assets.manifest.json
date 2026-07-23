@@ -1,0 +1,60 @@
+{
+  "generated": "2026-07-23",
+  "note": "Source assets pulled from live tandis.be. Processed derivatives land in assets/processed/ and are appended here with their processing chain.",
+  "assets": [
+    {
+      "file": "tandis-logo.svg",
+      "origin": "https://tandis.be/wp-content/uploads/2026/02/Tandis-Logo-SVG-1.svg",
+      "dimensions": "541x303 viewBox",
+      "filesize_kb": 10.5,
+      "format": "svg",
+      "used_for": "Brand source of truth. Wordmark TANDIS + tooth/orbit mark + caption text. Single fill #154150.",
+      "processing": "svgo optimize; extract standalone tooth-glyph path as brand mark component; inline as animatable component."
+    },
+    {
+      "file": "tandis-logo-header.svg",
+      "origin": "https://tandis.be/wp-content/uploads/2026/02/Tandis-Logo-SVG.svg",
+      "dimensions": "renders 268x150",
+      "filesize_kb": 6.6,
+      "format": "svg",
+      "used_for": "Header variant on live site. Reference only.",
+      "processing": "none (superseded by tandis-logo.svg)"
+    },
+    {
+      "file": "hero-smile.png",
+      "origin": "https://tandis.be/wp-content/uploads/2026/02/tandissmilec.png",
+      "dimensions": "682x682",
+      "filesize_kb": 507.3,
+      "format": "png",
+      "used_for": "Live site hero + og:image. Too small for full-bleed use.",
+      "processing": "Higgsfield upscale_image to >=2700px, then AVIF/WebP responsive set. Candidate for OG image after crop to 1200x630."
+    },
+    {
+      "file": "practice-render.png",
+      "origin": "https://tandis.be/wp-content/uploads/2026/03/Gemini_Generated_Image_offocfoffocfoffo-1-scaled.png",
+      "dimensions": "1451x2560 (portrait)",
+      "filesize_kb": 1615.2,
+      "format": "png",
+      "used_for": "About/praktijk section. AI-generated render of a practice interior (Gemini). MUST carry data-generated=true.",
+      "processing": "Crop/art-direct per breakpoint; AVIF/WebP responsive set. Upscale only if rendered wider than 1451px."
+    },
+    {
+      "file": "favicon-tooth-orbit.png",
+      "origin": "https://tandis.be/wp-content/uploads/2025/07/cropped-surreal_spilna_minimalist_tooth_with_a_simple_silver_orbit_-v__a755ed59-045c-4c4f-95bb-ed3aa6d64a80-1-270x270.png",
+      "dimensions": "270x270",
+      "filesize_kb": 11.3,
+      "format": "png",
+      "used_for": "Existing favicon; filename documents the brand instinct: 'minimalist tooth with a simple silver orbit'. Drives the signature element.",
+      "processing": "Superseded by an SVG favicon derived from the logo tooth-glyph. Kept as art-direction reference."
+    },
+    {
+      "file": "clinic-scan.mp4",
+      "origin": "https://tandis.be/wp-content/uploads/2026/02/dentist-showing-patient-a-3d-dental-scan-on-a-comp-2026-01-20-14-08-22-utc.mp4",
+      "dimensions": "1920x1080, 6.68s",
+      "filesize_kb": 3323.8,
+      "format": "mp4 (stock, '...utc' filename = licensed stock clip)",
+      "used_for": "'Moderne zorg' section band.",
+      "processing": "ffmpeg re-encode (H.264 crf tuned + faststart) at 1600w and 960w, poster frame extracted as AVIF/WebP. Decision: skip Higgsfield upscale_video/reframe - 1080p exceeds the largest rendered size of the band (object-fit cover), so credits are better spent on stills. Documented in PROGRESS."
+    }
+  ]
+}
