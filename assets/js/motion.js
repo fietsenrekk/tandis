@@ -5,19 +5,8 @@
   if (!window.gsap || !window.ScrollTrigger) return;
   gsap.registerPlugin(ScrollTrigger);
 
-  /* Lenis smooth scroll — fine pointers only, synced to GSAP ticker (one RAF loop) */
-  if (window.matchMedia("(pointer: fine)").matches) {
-    var s = document.createElement("script");
-    s.src = (document.body.getAttribute("data-root") || "") + "assets/js/lenis.min.js";
-    s.onload = function () {
-      if (!window.Lenis) return;
-      var lenis = new Lenis({ lerp: 0.12, wheelMultiplier: 1 });
-      lenis.on("scroll", ScrollTrigger.update);
-      gsap.ticker.add(function (t) { lenis.raf(t * 1000); });
-      gsap.ticker.lagSmoothing(0);
-    };
-    document.body.appendChild(s);
-  }
+  /* Native scroll everywhere — Lenis was removed: its smoothing lag reads as input delay,
+     and a medical site has no business softening the user's scroll. */
 
   /* Orbit dividers draw themselves as they enter — the chrome line is the section seam */
   document.querySelectorAll(".orbit-divider path, .footer-orbit path").forEach(function (p) {
