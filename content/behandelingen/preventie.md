@@ -9,11 +9,11 @@ slug: preventie
 
 ## Wat is het
 
-Preventie is de basis van alles wat we doen. Bij een preventieve afspraak kijken we jaarlijks of halfjaarlijks je hele mond na: tanden, tandvlees, oude vullingen en de zachte weefsels. We verwijderen tandsteen en aanslag, maken waar nodig röntgenfoto's om te zien wat het blote oog mist, en geven je concrete mondhygiëne-instructies die passen bij jouw mond — niet bij een gemiddelde mond.
+Preventie is de basis van alles wat we doen. Bij een preventieve afspraak kijken we jaarlijks of halfjaarlijks je hele mond na: tanden, tandvlees, oude vullingen en de zachte weefsels. We verwijderen tandsteen en aanslag, maken waar nodig röntgenfoto's om te zien wat het blote oog mist, en geven je concrete mondhygiëne-instructies die passen bij jouw mond, niet bij een gemiddelde mond.
 
 ## Wanneer heb je dit nodig
 
-Eigenlijk altijd, ook als je nergens last van hebt. Cariës en tandvleesproblemen doen in het begin geen pijn; tegen de tijd dat je iets voelt, is er vaak al meer aan de hand. Wie regelmatig op controle komt, laat kleine problemen klein blijven. Voor de meeste mensen volstaat een jaarlijks onderzoek. Heb je gevoelig tandvlees, veel oude vullingen of snel tandsteen, dan stellen we een halfjaarlijks ritme voor. Ook als je jaren niet bij een tandarts bent geweest, ben je welkom — we beginnen gewoon waar je nu staat, zonder oordeel.
+Eigenlijk altijd, ook als je nergens last van hebt. Cariës en tandvleesproblemen doen in het begin geen pijn; tegen de tijd dat je iets voelt, is er vaak al meer aan de hand. Wie regelmatig op controle komt, laat kleine problemen klein blijven. Voor de meeste mensen volstaat een jaarlijks onderzoek. Heb je gevoelig tandvlees, veel oude vullingen of snel tandsteen, dan stellen we een halfjaarlijks ritme voor. Ook als je jaren niet bij een tandarts bent geweest, ben je welkom. We beginnen gewoon waar je nu staat, zonder oordeel.
 
 ## Hoe voelt het
 
@@ -25,7 +25,7 @@ Reken op 30 tot 45 minuten voor een volledig onderzoek met reiniging. Is er lang
 
 ## Nazorg
 
-Na een reiniging mag je gewoon eten en drinken. Poets tweemaal per dag met fluoridetandpasta en reinig dagelijks tussen de tanden met ragers of floss — we tonen je tijdens de afspraak hoe je dat het handigst doet. Blijft een plek langer dan een week gevoelig, bel ons dan even op 03 888 68 88.
+Na een reiniging mag je gewoon eten en drinken. Poets tweemaal per dag met fluoridetandpasta en reinig dagelijks tussen de tanden met ragers of floss. We tonen je tijdens de afspraak hoe je dat het handigst doet. Blijft een plek langer dan een week gevoelig, bel ons dan even op 03 888 68 88.
 
 ## Wat kost het
 

@@ -13,7 +13,7 @@ Dat hangt af van de behandeling en je persoonlijke situatie. Preventieve zorg zo
 
 ## Ik ben bang van de tandarts. Kan ik bij jullie terecht?
 
-Ja, en je bent zeker niet de enige. Zeg het gerust bij het boeken of aan het begin van de afspraak. We leggen alles eerst uit voor we iets doen, je houdt zelf de controle, en stoppen kan altijd — daarvoor spreken we een simpel handgebaar af. Een eerste afspraak mag ook gewoon een gesprek zijn, zonder behandeling. Lees ook hoe [je eerste afspraak](/eerste-afspraak) verloopt.
+Ja, en je bent zeker niet de enige. Zeg het gerust bij het boeken of aan het begin van de afspraak. We leggen alles eerst uit voor we iets doen, je houdt zelf de controle, en stoppen kan altijd. Daarvoor spreken we een simpel handgebaar af. Een eerste afspraak mag ook gewoon een gesprek zijn, zonder behandeling. Lees ook hoe [je eerste afspraak](/eerste-afspraak) verloopt.
 
 ## Hoe verloopt een eerste bezoek?
 
@@ -21,7 +21,7 @@ Rustig. We maken kennis, luisteren naar wat jij wil en wat je eventueel tegenhou
 
 ## Ik heb hevige tandpijn buiten de openingsuren. Wat nu?
 
-Buiten onze openingsuren kan je terecht bij de tandarts van wacht via het nummer 0903 39 969 (betalend nummer). Tijdens de openingsuren bel je ons op 03 888 68 88 — voor echte pijnklachten maken we zo snel mogelijk plaats in de agenda.
+Buiten onze openingsuren kan je terecht bij de tandarts van wacht via het nummer 0903 39 969 (betalend nummer). Tijdens de openingsuren bel je ons op 03 888 68 88. Voor echte pijnklachten maken we zo snel mogelijk plaats in de agenda.
 
 ## Vanaf welke leeftijd komen kinderen best langs?
 
@@ -29,7 +29,7 @@ Breng je kind gerust al vroeg mee, bijvoorbeeld tijdens je eigen controle. Zo wo
 
 ## Waar kan ik parkeren?
 
-De praktijk ligt in de Lange Gasthuisstraat 3, in het centrum van Antwerpen. In de directe omgeving vind je meerdere publieke parkings op wandelafstand. Kom je met de fiets of het openbaar vervoer, dan zit je hier eveneens goed — de praktijk is vlot bereikbaar vanuit het hele centrum.
+De praktijk ligt in de Lange Gasthuisstraat 3, in het centrum van Antwerpen. In de directe omgeving vind je meerdere publieke parkings op wandelafstand. Kom je met de fiets of het openbaar vervoer, dan zit je hier eveneens goed. De praktijk is vlot bereikbaar vanuit het hele centrum.
 
 ## Kan ik online een afspraak maken?
 
@@ -37,7 +37,7 @@ Ja, via Doctena. Je kiest zelf een moment dat past, ook buiten onze telefoonuren
 
 ## Doet een behandeling pijn? Krijg ik verdoving?
 
-Bij elke behandeling die gevoelig kan zijn, gebruiken we plaatselijke verdoving en beginnen we pas als die goed werkt. De prik zelf verzachten we met een verdovende gel vooraf. Helemaal zonder gevoel is tandheelkunde nooit — druk en trillingen blijven voelbaar, en na sommige behandelingen zijn tanden enkele dagen gevoelig. We zeggen je vooraf eerlijk wat je mag verwachten.
+Bij elke behandeling die gevoelig kan zijn, gebruiken we plaatselijke verdoving en beginnen we pas als die goed werkt. De prik zelf verzachten we met een verdovende gel vooraf. Helemaal zonder gevoel is tandheelkunde nooit, druk en trillingen blijven voelbaar, en na sommige behandelingen zijn tanden enkele dagen gevoelig. We zeggen je vooraf eerlijk wat je mag verwachten.
 
 ## Hoe vaak moet ik op controle komen?
 
@@ -45,6 +45,6 @@ Voor de meeste mensen volstaat een jaarlijks mondonderzoek. Heb je gevoelig tand
 
 ## Wat breng ik mee naar mijn afspraak?
 
-Je elektronische identiteitskaart (eID) en een lijstje van de medicatie die je neemt. Gebruik je een medicatieschema van je apotheek of huisarts, breng dat dan mee. Kom je van een andere tandarts en heb je recente röntgenfoto's, dan zijn die welkom maar niet verplicht — we vragen ze zo nodig zelf op.
+Je elektronische identiteitskaart (eID) en een lijstje van de medicatie die je neemt. Gebruik je een medicatieschema van je apotheek of huisarts, breng dat dan mee. Kom je van een andere tandarts en heb je recente röntgenfoto's, dan zijn die welkom maar niet verplicht. We vragen ze zo nodig zelf op.
 
-Staat je vraag er niet bij? Bel ons op 03 888 68 88 of mail naar info@tandis.be — we helpen je graag verder.
+Staat je vraag er niet bij? Bel ons op 03 888 68 88 of mail naar info@tandis.be. We helpen je graag verder.

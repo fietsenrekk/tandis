@@ -110,10 +110,17 @@
       "use": "favicon",
       "generated": false,
       "kb": 1.2
+    },
+    {
+      "file": "assets/img/beh-{preventie,orthodontie,kroon,cosmetisch}-{800.webp,800.jpg,1200.avif}",
+      "chain": "nano_banana_pro 4:3 stills (jobs b6f84eb2/9e9c3f7a/58a6cf69/6a7dabca) -> ffmpeg WebP/AVIF/JPG",
+      "use": "behandelingen image cards (4 of 6 = 2/3 of blocks); objects only, never clinical results",
+      "generated": true,
+      "kb": "5-18 each"
     }
   ],
   "higgsfield_credit_spend": {
-    "total": 6,
-    "detail": "2 (smile 4k upscale, unused in final layout but archived) + 2 (nano still) + 2 (still 4k upscale)"
+    "total": 14,
+    "detail": "6 (hero pipeline, earlier) + 8 (4 behandelingen stills, nano_banana_pro)"
   }
 }

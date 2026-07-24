@@ -13,11 +13,11 @@ Bij een wortelkanaalbehandeling verwijderen we de ontstoken of afgestorven zenuw
 
 ## Wanneer heb je dit nodig
 
-Een zenuw raakt ontstoken of sterft af wanneer bacteriën tot in het binnenste van de tand doordringen: door een diep gaatje, een lekkende oude vulling of een trauma, zoals een val of een klap op de tand. Typische signalen zijn aanhoudende of kloppende tandpijn, langdurige gevoeligheid voor warm, pijn bij het bijten of een dikke wang. Soms is er geen pijn en zien we het probleem pas op een röntgenfoto. Hoe eerder we erbij zijn, hoe rustiger de behandeling verloopt — wacht dus niet tot de pijn onhoudbaar wordt.
+Een zenuw raakt ontstoken of sterft af wanneer bacteriën tot in het binnenste van de tand doordringen: door een diep gaatje, een lekkende oude vulling of een trauma, zoals een val of een klap op de tand. Typische signalen zijn aanhoudende of kloppende tandpijn, langdurige gevoeligheid voor warm, pijn bij het bijten of een dikke wang. Soms is er geen pijn en zien we het probleem pas op een röntgenfoto. Hoe eerder we erbij zijn, hoe rustiger de behandeling verloopt, wacht dus niet tot de pijn onhoudbaar wordt.
 
 ## Hoe voelt het
 
-De reputatie van deze behandeling is slechter dan de realiteit. We verdoven de tand volledig en beginnen pas als je niets meer voelt; bij een fel ontstoken zenuw nemen we daar bewust extra tijd voor en verdoven we bij als dat nodig is. Tijdens de behandeling voel je vooral dat er aan je tand gewerkt wordt: druk, spoelen, geen scherpe pijn. Je kan altijd je hand opsteken om te pauzeren. Voor veel mensen is het vooral lang stilliggen met de mond open — we lassen tussendoor rustmomenten in. Na de behandeling, als de verdoving uitwerkt, is de tand meestal enkele dagen gevoelig bij het bijten. Een gewone pijnstiller volstaat doorgaans.
+De reputatie van deze behandeling is slechter dan de realiteit. We verdoven de tand volledig en beginnen pas als je niets meer voelt; bij een fel ontstoken zenuw nemen we daar bewust extra tijd voor en verdoven we bij als dat nodig is. Tijdens de behandeling voel je vooral dat er aan je tand gewerkt wordt: druk, spoelen, geen scherpe pijn. Je kan altijd je hand opsteken om te pauzeren. Voor veel mensen is het vooral lang stilliggen met de mond open. We lassen tussendoor rustmomenten in. Na de behandeling, als de verdoving uitwerkt, is de tand meestal enkele dagen gevoelig bij het bijten. Een gewone pijnstiller volstaat doorgaans.
 
 ## Hoe lang duurt het
 
@@ -25,7 +25,7 @@ Reken op 60 tot 90 minuten per zitting. Een voortand met één kanaal is vaak in
 
 ## Nazorg
 
-Kauw de eerste dagen liever aan de andere kant en vermijd heel harde dingen op de behandelde tand tot de definitieve opbouw of kroon geplaatst is — een tand zonder zenuw is brozer. Gevoeligheid bij het bijten mag, felle pijn of zwelling niet: bel ons in dat geval op 03 888 68 88. Kom nadien op controle zoals afgesproken, zodat we zien of alles rustig geneest.
+Kauw de eerste dagen liever aan de andere kant en vermijd heel harde dingen op de behandelde tand tot de definitieve opbouw of kroon geplaatst is, een tand zonder zenuw is brozer. Gevoeligheid bij het bijten mag, felle pijn of zwelling niet: bel ons in dat geval op 03 888 68 88. Kom nadien op controle zoals afgesproken, zodat we zien of alles rustig geneest.
 
 ## Wat kost het
 

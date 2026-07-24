@@ -1,6 +1,6 @@
 #!/bin/sh
 # Assemble pages from partials. Run from INSIDE tandis/:  sh partials/build.sh
-# (running it elsewhere silently produces empty files — same gotcha as bravo-dent)
+# (running it elsewhere silently produces empty files, same gotcha as bravo-dent)
 set -e
 
 BOOKING_URL="https://www.doctena.be/nl/specialiteit/tandarts/praktijk-tandis-2031798#25279"

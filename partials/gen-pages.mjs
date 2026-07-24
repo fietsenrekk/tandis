@@ -124,8 +124,8 @@ const asideCard = `
     <ul class="aside-facts">
       <li><span class="k">adres</span><span class="v">Lange Gasthuisstraat 3</span></li>
       <li><span class="k">stad</span><span class="v">2000 Antwerpen</span></li>
-      <li><span class="k">open</span><span class="v">ma–vr 09:00–17:00</span></li>
-      <li><span class="k">telefonisch</span><span class="v">09:00–16:00</span></li>
+      <li><span class="k">open</span><span class="v">ma-vr 09:00-17:00</span></li>
+      <li><span class="k">telefonisch</span><span class="v">09:00-16:00</span></li>
     </ul>
   </div>
 </aside>`;

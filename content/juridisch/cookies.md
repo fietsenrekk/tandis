@@ -7,7 +7,7 @@ slug: cookies
 
 # Cookiebeleid
 
-Kort en goed: **deze website plaatst geen cookies.** Geen analytische cookies, geen marketingcookies, geen trackers. Daarom zie je bij ons ook geen cookiebanner — er valt niets te aanvaarden of te weigeren.
+Kort en goed: **deze website plaatst geen cookies.** Geen analytische cookies, geen marketingcookies, geen trackers. Daarom zie je bij ons ook geen cookiebanner, er valt niets te aanvaarden of te weigeren.
 
 ## De kaart
 
